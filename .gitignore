@@ -4,3 +4,6 @@ dist/
 *.pdf
 qa-results.json
 test-output/
+
+!public/blog/
+!public/blog/**
