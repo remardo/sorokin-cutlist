@@ -1,0 +1,6 @@
+node_modules/
+dist/
+*.png
+*.pdf
+qa-results.json
+test-output/
